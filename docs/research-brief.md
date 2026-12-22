@@ -69,7 +69,7 @@ The tool **downloads data on first run and refreshes it when a new patch appears
 | Stat text translations | RePoE `stat_translations/` | ✅ Exists. |
 | Unique items with their mods | Path of Building PoE2 — `src/Data/Uniques/*.lua` | ✅ Verified. Base type, variants, mod text. (RePoE's `uniques.json` has names only.) |
 | Calculations: DPS, life/ES, resists, effective HP | Path of Building PoE2 engine, run headless (`src/HeadlessWrapper.lua`) | ✅ Verified. MIT-licensed code. Needs LuaJIT + lua-zlib, luautf8, luafilesystem. Use a pinned git checkout (installed releases leave the headless wrapper out). |
-| Unique prices (budget flags) | poe.ninja economy API — `/poe2/api/economy/...` | ✅ Allowed for third parties. Rules: cache ~5 min+, identifying User-Agent. Exact unique-item endpoint shape to confirm. |
+| Unique prices (budget flags) | poe.ninja economy API — `/poe2/api/economy/...` | ✅ Allowed for third parties. Rules: cache ~5 min+, identifying User-Agent. Used by the dev script `npm run ninja` (scripts/ninja/), not by the extension: poe.ninja asks end-user apps to go through their own backend. |
 | In-game export format | GGG Build Planner `.build` (developer docs → File Formats) | ✅ Documented, "Version: 1 (Experimental)". |
 
 ### Passive tree export — details

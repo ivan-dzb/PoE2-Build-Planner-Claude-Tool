@@ -31,6 +31,7 @@ Needs Node 20+.
 npm install
 npm run build
 npm run smoke        # starts the server and calls every tool
+npm run -s ninja -- mageblood --mods   # poe.ninja prices, compact output (--help for filters)
 npm run package      # builds release/poe2-build-planner-<version>.mcpb
 ```
 
